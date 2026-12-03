@@ -1,5 +1,14 @@
 [
   {
+    "testata": "Il Mondo di Baby Pepita",
+    "titolo": "Disabilità, diritti e possibilità",
+    "data": "2026-12-03",
+    "url": "https://ilmondodibabypepita.it/blog/disabilita-diritti-e-possibilita.html",
+    "sintesi": "La disabilità non rende una vita meno degna. Diritti, barriere e HandiMap: perché autonomia e partecipazione diventino possibilità concrete.",
+    "copertina": "assets/scritti-copertine/disabilita-diritti-e-possibilita.jpg",
+    "alt_copertina": "Illustrazione di una donna in carrozzina su un percorso accessibile, con il titolo «Disabilità, diritti e possibilità», la scritta «La vita non si ferma», le parole «Autonomia, partecipazione, diritti» e il marchio HandiMap."
+  },
+  {
     "testata": "Appunti di Zelda",
     "titolo": "Fiori in musica: 7 storie sorprendenti",
     "data": "2026-11-23",
