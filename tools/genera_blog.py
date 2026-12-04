@@ -146,7 +146,7 @@ def main():
   </div>
   <p class="nota"><a class="btn-opere" href="../blog.html">Tutti gli articoli</a></p>
 </article>'''
-    open(f"blog/{slug}.html","w").write(pagina("../",f"{titolo} · Blog di Manilla",desc,f"blog/{slug}.html",B+"blog/"+cop[0] if cop else B+"assets/og-manilla.jpg","article",ld,art))
+    open(f"blog/{slug}.html","w").write(pagina("../",str(fm.get("titolo_seo") or f"{titolo} · Blog di Manilla"),desc,f"blog/{slug}.html",B+"blog/"+cop[0] if cop else B+"assets/og-manilla.jpg","article",ld,art))
     imgs=re.findall(r'src="(img/[^"]+)" alt="[^"]*" width="(\d+)" height="(\d+)"',body)
     copl=list(cop) if cop else ([imgs[0][0],int(imgs[0][1]),int(imgs[0][2])] if imgs else None)
     indice[slug]={"slug":slug,"titolo":titolo,"data":dataora,"copertina":copl}
