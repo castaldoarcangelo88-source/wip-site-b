@@ -37,7 +37,13 @@ La campagna propone diversi gadget solidali, con importi di donazione diversi.
 
 ![Volantino dei doni solidali Telethon: cuore di cioccolato 15 €, candela 6 €, portachiavi cubo 5 €, palline natalizie 3 €, tazze 8 €.](/immagini-caricate/2026-12-07-telethon-volantino.jpg)
 
-Con la donazione legata a un gadget si contribuisce alla ricerca sulle malattie genetiche rare. I prodotti sono il cuore di cioccolato a **15 €**, la candela a **6 €**, il portachiavi cubo a **5 €**, la pallina natalizia a **3 €** e la tazza a **8 €**.
+Con la donazione legata a un gadget si contribuisce alla ricerca sulle malattie genetiche rare. I prodotti sono:
+
+- cuore di cioccolato: **15 €**
+- candela: **6 €**
+- portachiavi cubo: **5 €**
+- pallina natalizia: **3 €**
+- tazza: **8 €**
 
 Non giriamoci dall’altra parte solo perché oggi una malattia non riguarda noi. Può capitare a chiunque, a qualunque età, e chi la affronta cerca aiuto e risposte; troppo spesso trova menefreghismo, indifferenza o paura di chiedere. Quando si conoscono informazioni utili e verificate, non condividerle con chi cerca risposte può diventare omertà. Le malattie riguardano tutti, senza distinzioni, e quelle rare, spesso invisibili, rendono ancora più difficile essere ascoltati.
 
