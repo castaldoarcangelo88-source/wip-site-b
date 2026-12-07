@@ -1,6 +1,6 @@
 ---
-titolo: Malattie rare e ricerca Telethon, perché non voltarsi dall’altra parte
-titolo_seo: 'Malattie rare e Telethon: non voltarsi dall’altra parte'
+titolo: 'Il sapere ci salverà dall’ignoranza: malattie rare e Telethon'
+titolo_seo: 'Il sapere ci salverà dall’ignoranza: malattie rare e Telethon'
 slug: malattie-rare-ricerca-telethon
 data: 2026-12-07 12:30:00
 categorie:
