@@ -1,6 +1,15 @@
 [
   {
     "testata": "Il Mondo di Baby Pepita",
+    "titolo": "Oggi voglio guardare il Vangelo attraverso l'arte",
+    "data": "2026-12-13",
+    "url": "https://ilmondodibabypepita.it/blog/vangelo-attraverso-arte-san-giovanni-battista.html",
+    "sintesi": "«In mezzo a voi sta uno che voi non conoscete»: il Vangelo della terza domenica di Avvento guardato attraverso quattro dipinti di San Giovanni Battista.",
+    "copertina": "assets/scritti-copertine/vangelo-attraverso-arte-san-giovanni-battista.jpg",
+    "alt_copertina": "Copertina dell'articolo: quattro dipinti di San Giovanni Battista affiancati, con il titolo «Oggi voglio guardare il Vangelo attraverso l'arte»."
+  },
+  {
+    "testata": "Il Mondo di Baby Pepita",
     "titolo": "Il sapere ci salverà dall’ignoranza: malattie rare e Telethon",
     "data": "2026-12-07",
     "url": "https://ilmondodibabypepita.it/blog/malattie-rare-ricerca-telethon.html",
