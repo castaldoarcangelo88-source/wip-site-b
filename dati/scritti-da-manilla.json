@@ -1,5 +1,14 @@
 [
   {
+    "testata": "Appunti di Zelda",
+    "titolo": "La Stella di Natale, la storia affascinante del fiore simbolo delle feste",
+    "data": "2026-12-12",
+    "url": "https://www.appuntidizelda.it/la-stella-di-natale-la-storia-affascinante-del-fiore-simbolo-delle-feste/",
+    "sintesi": "Dalle origini in Messico, dove gli Aztechi la chiamavano Cuetlaxochitl, alle nostre case a dicembre: la storia del fiore rosso simbolo del Natale.",
+    "copertina": "assets/scritti-copertine/stella-di-natale.jpg",
+    "alt_copertina": "Copertina dell'articolo «La Stella di Natale, la storia affascinante del fiore simbolo delle feste» su Appunti di Zelda"
+  },
+  {
     "testata": "Il Mondo di Baby Pepita",
     "titolo": "Oggi voglio guardare il Vangelo attraverso l'arte",
     "data": "2026-12-13",
