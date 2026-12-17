@@ -1,6 +1,15 @@
 [
   {
     "testata": "Appunti di Zelda",
+    "titolo": "I simboli del Natale, 7 storie sorprendenti da scoprire",
+    "data": "2026-12-17",
+    "url": "https://www.appuntidizelda.it/i-simboli-del-natale-7-storie-sorprendenti-da-scoprire/",
+    "sintesi": "Dall'albero di Natale al presepe, dalla stella al vischio, dalla ghirlanda alle lucine e alle campanelle: sette storie e leggende sui simboli più amati delle feste.",
+    "copertina": "assets/scritti-copertine/simboli-del-natale.jpg",
+    "alt_copertina": "Copertina dell'articolo «I simboli del Natale, 7 storie sorprendenti da scoprire» su Appunti di Zelda"
+  },
+  {
+    "testata": "Appunti di Zelda",
     "titolo": "La Stella di Natale, la storia affascinante del fiore simbolo delle feste",
     "data": "2026-12-12",
     "url": "https://www.appuntidizelda.it/la-stella-di-natale-la-storia-affascinante-del-fiore-simbolo-delle-feste/",
